@@ -1,0 +1,2 @@
+# finrise
+finrise by ai
